@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brochure Automatización Industrial</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=cabinet-grotesk@500,700&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="light"]{
+      --text-xs:clamp(.75rem,.7rem + .25vw,.875rem);
+      --text-sm:clamp(.875rem,.8rem + .35vw,1rem);
+      --text-base:clamp(1rem,.95rem + .25vw,1.125rem);
+      --text-lg:clamp(1.125rem,1rem + .75vw,1.5rem);
+      --text-xl:clamp(1.5rem,1.2rem + 1.25vw,2.25rem);
+      --text-2xl:clamp(2rem,1.2rem + 2.5vw,3.5rem);
+      --space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;--space-12:3rem;--space-16:4rem;--space-20:5rem;
+      --color-bg:#f7f6f2;--color-surface:#fbfbf9;--color-surface-2:#f1eee8;--color-border:#d4d1ca;--color-text:#28251d;--color-text-muted:#66635c;--color-primary:#01696f;--color-primary-hover:#0c4e54;--color-primary-soft:#dbeceb;--color-gold:#b8860b;--color-accent:#964219;
+      --radius-md:.75rem;--radius-lg:1rem;--radius-xl:1.25rem;--shadow-md:0 10px 30px rgba(25,25,20,.08);--shadow-lg:0 18px 50px rgba(25,25,20,.12);
+      --font-body:'Satoshi', sans-serif;--font-display:'Cabinet Grotesk', sans-serif;
+    }
+    [data-theme="dark"]{
+      --color-bg:#171614;--color-surface:#1d1b18;--color-surface-2:#24221f;--color-border:#3b3834;--color-text:#ece8df;--color-text-muted:#b1aca2;--color-primary:#5aa5a9;--color-primary-hover:#7db9bd;--color-primary-soft:#223536;--color-gold:#deb64f;--color-accent:#d38c61;
+      --shadow-md:0 10px 30px rgba(0,0,0,.25);--shadow-lg:0 18px 50px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--font-body);font-size:var(--text-base);line-height:1.6;background:var(--color-bg);color:var(--color-text)}
+    img,svg{display:block;max-width:100%}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1160px,calc(100% - 2rem));margin-inline:auto}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:var(--color-primary);color:#fff;padding:.75rem 1rem;border-radius:.5rem;z-index:99}
+    header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--color-bg) 86%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.85rem;font-weight:700}
+    .brand-mark{width:42px;height:42px;padding:8px;border-radius:12px;background:linear-gradient(135deg,var(--color-primary-soft),transparent), var(--color-surface-2);border:1px solid var(--color-border)}
+    .brand span{font-size:var(--text-sm);letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted)}
+    .nav-links{display:flex;gap:1rem;flex-wrap:wrap}
+    .nav-links a{padding:.6rem .9rem;border-radius:999px;font-size:var(--text-sm)}
+    .nav-links a:hover,.theme:hover{background:var(--color-surface-2)}
+    .theme{border:1px solid var(--color-border);background:var(--color-surface);border-radius:999px;padding:.65rem .8rem;min-width:44px;min-height:44px}
+    .hero{padding:var(--space-16) 0 var(--space-12)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:var(--space-8);align-items:end}
+    .eyebrow{display:inline-flex;gap:.5rem;align-items:center;background:var(--color-primary-soft);color:var(--color-primary);padding:.5rem .9rem;border-radius:999px;font-size:var(--text-sm);font-weight:700;margin-bottom:1rem}
+    h1,h2,h3{font-family:var(--font-display);line-height:1.04}
+    h1{font-size:var(--text-2xl);max-width:11ch;letter-spacing:-.03em;margin-bottom:1rem}
+    .lead{font-size:var(--text-lg);color:var(--color-text-muted);max-width:58ch}
+    .hero-card{background:linear-gradient(180deg,var(--color-surface),var(--color-surface-2));border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-8);box-shadow:var(--shadow-lg)}
+    .hero-card h3{font-size:var(--text-lg);margin-bottom:1rem}
+    .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .stat{padding:1rem;border-radius:1rem;background:var(--color-bg);border:1px solid var(--color-border)}
+    .stat strong{display:block;font-size:var(--text-xl);font-family:var(--font-display);color:var(--color-primary)}
+    section{padding:var(--space-12) 0}
+    .section-head{display:flex;justify-content:space-between;gap:1rem;align-items:end;margin-bottom:var(--space-8)}
+    .section-head p{max-width:60ch;color:var(--color-text-muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+    .card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:1.4rem;box-shadow:var(--shadow-md)}
+    .card .num{display:inline-flex;width:2.2rem;height:2.2rem;align-items:center;justify-content:center;border-radius:999px;background:var(--color-primary-soft);color:var(--color-primary);font-weight:700;margin-bottom:1rem}
+    .card h3{font-size:var(--text-lg);margin-bottom:.6rem}
+    .card p{color:var(--color-text-muted)}
+    .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+    .chip{padding:.45rem .8rem;border-radius:999px;background:var(--color-surface-2);border:1px solid var(--color-border);font-size:var(--text-sm)}
+    .highlight{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.25rem}
+    .panel{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-8)}
+    .panel h3{font-size:var(--text-lg);margin-bottom:1rem}
+    .list{display:grid;gap:.75rem}
+    .list div{padding:.9rem 1rem;border-radius:1rem;background:var(--color-surface-2);border:1px solid var(--color-border)}
+    .sector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+    .sector{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:1.35rem}
+    .sector h3{display:flex;align-items:center;gap:.75rem;font-size:var(--text-lg);margin-bottom:.8rem}
+    .icon{width:2.25rem;height:2.25rem;border-radius:.8rem;background:var(--color-primary-soft);display:grid;place-items:center;color:var(--color-primary);flex:0 0 auto}
+    ul{padding-left:1.1rem;color:var(--color-text-muted)}
+    li+li{margin-top:.45rem}
+    .cta{padding-bottom:var(--space-16)}
+    .cta-box{display:grid;grid-template-columns:1.1fr .9fr;gap:1.25rem;background:linear-gradient(135deg,var(--color-primary),#0b5054);color:#fff;border-radius:1.5rem;padding:var(--space-10);box-shadow:var(--shadow-lg)}
+    .cta-box p{color:rgba(255,255,255,.82)}
+    .cta-box .mini{display:grid;gap:.8rem}
+    .mini div{padding:1rem;border:1px solid rgba(255,255,255,.15);border-radius:1rem;background:rgba(255,255,255,.06)}
+    footer{padding:2rem 0 3rem;color:var(--color-text-muted);font-size:var(--text-sm)}
+    @media (max-width:900px){
+      .hero-grid,.highlight,.cta-box,.cards,.sector-grid{grid-template-columns:1fr}
+      h1{max-width:14ch}
+      .section-head{display:block}
+    }
+    @media (max-width:640px){
+      .nav{align-items:flex-start;flex-direction:column}
+      .nav-links{width:100%}
+      .hero-stats{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="container nav">
+      <div class="brand" aria-label="Marca">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M16 45L31 18L46 45" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M25 33H39" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="32" cy="49" r="4" fill="currentColor"/>
+        </svg>
+        <div>
+          <strong>Industrial Automation</strong>
+          <span>Control · SCADA · IT/OT</span>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#arquitectura">Integración</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="theme" type="button" data-theme-toggle aria-label="Cambiar tema">◐</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Servicios de Automatización Industrial, Control y SCADA</div>
+          <h1>Diseño, integración y modernización de sistemas industriales.</h1>
+          <p class="lead">Brochure corporativo para presentar servicios de survey, ingeniería, desarrollo PLC/SCADA/HMI, arquitectura de comunicaciones e integración IT/OT con foco en operación segura, trazabilidad y transformación digital.</p>
+        </div>
+        <aside class="hero-card" aria-label="Resumen del alcance">
+          <h3>Alcance principal</h3>
+          <div class="hero-stats">
+            <div class="stat"><strong>5</strong><span>líneas de servicio</span></div>
+            <div class="stat"><strong>4</strong><span>sectores con experiencia</span></div>
+            <div class="stat"><strong>PLC / SCADA</strong><span>desarrollo y puesta en marcha</span></div>
+            <div class="stat"><strong>IT/OT</strong><span>integración de planta a cloud</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Servicios</p>
+            <h2>Portafolio técnico</h2>
+          </div>
+          <p>La propuesta está organizada para acompañar al cliente desde la evaluación inicial hasta la implementación, comisionamiento e integración con entornos digitales y corporativos.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="num">1</div>
+            <h3>Survey / Inspección de planta y procesos</h3>
+            <p>Evaluación en sitio para identificar el estado actual de automatización, control, instrumentación, PLCs, HMIs, SCADA, redes industriales y necesidades operativas del cliente.</p>
+            <div class="chips"><span class="chip">Levantamiento técnico</span><span class="chip">Arquitectura existente</span><span class="chip">Requerimientos del proyecto</span></div>
+          </article>
+          <article class="card">
+            <div class="num">2</div>
+            <h3>Análisis de documentación y especificaciones</h3>
+            <p>Revisión de filosofía de control, listas de señales, P&amp;IDs, Cause &amp; Effect, datasheets y requerimientos operativos o de seguridad para validar viabilidad técnica y detectar gaps de diseño.</p>
+            <div class="chips"><span class="chip">Viabilidad técnica</span><span class="chip">Detección de riesgos</span><span class="chip">Revisión documental</span></div>
+          </article>
+          <article class="card">
+            <div class="num">3</div>
+            <h3>Desarrollo de software PLC, SCADA y HMI</h3>
+            <p>Diseño, modificación y puesta en marcha de software de control con lógica, secuencias, alarmas, tendencias, integración de señales, FAT/SAT, comisionamiento y soporte de arranque.</p>
+            <div class="chips"><span class="chip">Siemens</span><span class="chip">Rockwell</span><span class="chip">WinCC</span><span class="chip">Ignition</span><span class="chip">AVEVA</span><span class="chip">iFIX</span></div>
+          </article>
+          <article class="card">
+            <div class="num">4</div>
+            <h3>Arquitectura de red y comunicaciones industriales</h3>
+            <p>Diseño y evaluación de redes para integrar PLC, SCADA, HMI, servidores, máquinas virtuales, firewalls, gateways y redes OT con segmentación básica e interfaces con terceros.</p>
+            <div class="chips"><span class="chip">Modbus RTU/TCP</span><span class="chip">PLC-SCADA-HMI</span><span class="chip">Firewalls industriales</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura">
+      <div class="container highlight">
+        <div class="panel">
+          <p class="eyebrow">IT/OT Integration Services</p>
+          <h2>Conectar planta, datos y operación.</h2>
+          <p style="color:var(--color-text-muted);margin-top:1rem;">Integración de sistemas industriales físicos con plataformas cloud, bases de datos, dashboards, sistemas IT y soluciones digitales para habilitar visibilidad remota, reporting, trazabilidad y soporte a iniciativas de transformación digital industrial.</p>
+        </div>
+        <div class="panel">
+          <h3>Capacidades incluidas</h3>
+          <div class="list">
+            <div>Integración con plataformas cloud y bases de datos.</div>
+            <div>Dashboards operativos, recolección de datos y reporting.</div>
+            <div>Trazabilidad, monitoreo remoto y soporte a decisiones.</div>
+            <div>Conexión entre sistemas de planta, redes OT y entornos IT.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectores">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Cobertura</p>
+            <h2>Áreas de experiencia</h2>
+          </div>
+          <p>El contenido se ha organizado por industria para que el brochure sea fácil de leer por clientes técnicos, jefes de proyecto, integradores y usuarios finales.</p>
+        </div>
+        <div class="sector-grid">
+          <article class="sector">
+            <h3><span class="icon">⛽</span>Oil &amp; Gas</h3>
+            <ul>
+              <li>Almacenamiento y transferencia de hidrocarburos.</li>
+              <li>Sistemas de tank gauging y operaciones tank-to-tank, tank-to-tanker y tank-to-pipeline.</li>
+              <li>Pipelines single-product y multi-product.</li>
+              <li>Sistemas de control y seguridad para operaciones críticas, incluyendo arquitecturas de alta disponibilidad y configuraciones 1oo2 / 2oo2.</li>
+            </ul>
+          </article>
+          <article class="sector">
+            <h3><span class="icon">💧</span>Tratamiento de agua y refrigeración</h3>
+            <ul>
+              <li>Recolección de aguas de lluvia y tratamiento de agua.</li>
+              <li>Control de bombeo y monitoreo de variables de proceso.</li>
+              <li>Automatización de sistemas de enfriamiento.</li>
+              <li>Control de infraestructura auxiliar para data centers.</li>
+            </ul>
+          </article>
+          <article class="sector">
+            <h3><span class="icon">💊</span>Pharmaceutical</h3>
+            <ul>
+              <li>Control de procesos mediante PLC.</li>
+              <li>Integración de robótica y control de servomotores.</li>
+              <li>Sistemas HMI/SCADA para monitoreo de proceso.</li>
+              <li>Automatización de líneas y equipos especializados.</li>
+            </ul>
+          </article>
+          <article class="sector">
+            <h3><span class="icon">🏭</span>Manufactura</h3>
+            <ul>
+              <li>Control automatizado de motores.</li>
+              <li>Integración PLC-VSD / VFD.</li>
+              <li>Monitoreo de carga y secuencias automáticas de operación.</li>
+              <li>Control y supervisión de líneas o equipos industriales.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contacto">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="eyebrow" style="background:rgba(255,255,255,.12);color:#fff;">Brochure listo para presentación</p>
+            <h2>Documento visual para propuestas comerciales y reuniones técnicas.</h2>
+            <p style="margin-top:1rem;">El diseño quedó preparado como brochure digital de una página, con estilo corporativo, lectura clara y estructura apta para convertir luego a PDF o presentación comercial.</p>
+          </div>
+          <div class="mini">
+            <div><strong>Formato:</strong> brochure web responsive en español.</div>
+            <div><strong>Tono:</strong> técnico, corporativo y orientado a industria.</div>
+            <div><strong>Siguiente paso:</strong> añadir logo, datos de contacto, correo, teléfono y ubicación.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Brochure conceptual de servicios de automatización industrial, control, SCADA e integración IT/OT.</div>
+  </footer>
+
+  <script>
+    (function(){
+      const btn=document.querySelector('[data-theme-toggle]');
+      const root=document.documentElement;
+      let theme=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+      root.setAttribute('data-theme',theme);
+      btn.addEventListener('click',()=>{
+        theme=theme==='dark'?'light':'dark';
+        root.setAttribute('data-theme',theme);
+      });
+    })();
+  </script>
+</body>
+</html>
